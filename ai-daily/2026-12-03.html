@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>半导体AI日报 · 2026-12-03: 微软采用Intel EMIB封装，TSMC推AI设计套件</title>
+<style>
+body{max-width:780px;margin:0 auto;padding:24px 16px;background:#fff;color:#2a2d31;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;font-size:17px;line-height:1.6;}
+h1{font-size:24px;line-height:1.35;margin:0 0 14px;color:#1e2028;}
+h2{font-size:19px;margin:14px 0 8px;color:#1e2028;}
+p{margin:0 0 8px;}
+.cover{width:100%;max-width:780px;border-radius:6px;margin-bottom:18px;}
+.quote{font-size:14px;color:#52525B;font-style:italic;text-align:center;margin-bottom:14px;}
+.card{background:#fafbfc;border-left:4px solid #d4855e;padding:18px;margin-bottom:14px;border-radius:0 6px 6px 0;}
+.card:nth-child(even){border-left-color:#5b8def;}
+.source{font-size:13px;color:#8a929d;margin-top:6px;}
+a{color:#d4855e;text-decoration:none;}
+a:hover{text-decoration:underline;}
+.refs{margin-top:20px;font-size:14px;}
+.refs h2{font-size:16px;}
+.refs ol{margin:0;padding-left:20px;}
+.refs li{margin-bottom:6px;}
+</style>
+</head>
+<body>
+<img class="cover" src="/ai-daily/covers/2026-12-03.jpg" style="width:100%;max-width:780px;border-radius:6px;margin-bottom:18px;" alt="半导体AI日报封面">
+<p class="quote">先进封装已从代工的后台环节跃升为AI算力供应链的核心瓶颈：CoWoS产能受限正推动超大规模客户重构封装来源格局，Agentic EDA则把制程知识转化为agent可读的技术层，从源头压缩AI芯片设计周期。</p>
+<h1>半导体AI日报 · 2026-12-03: 微软采用Intel EMIB封装，TSMC推AI设计套件</h1>
+
+<div class="card">
+<h2>01 · 微软成首个公开采用Intel EMIB封装的AI芯片客户，Google TPU亦评估转向</h2>
+<p>微软与Intel于11月18日宣布扩大Azure基础设施长期合作，微软成为首家公开确认在自研芯片上采用Intel Foundry嵌入式多芯片互连桥（EMIB）先进封装的云厂商，协议同步锁定多年期Xeon供应（含Diamond Rapids）与CXL内存、QAT、机密计算协同。传Google第九代TPU经联发科评估EMIB-T，部分产品拟由TSMC CoWoS转向Intel封装。</p>
+<p><strong>核心看点：</strong>在CoWoS长期满载的背景下，超大规模客户开始为先进封装引入第二来源，Intel借微软订单建立先进封装参考客户；但EMIB-T载板上季度良率约35%、低于50%的年末目标，仍是其量产能否兑现的关键变量。</p>
+<p class="source">来源：<a href="https://futurumgroup.com/insights/microsoft-picks-intel-emib-to-package-future-azure-silicon">Futurum Group</a></p>
+</div>
+
+<div class="card">
+<h2>02 · TSMC发布AI设计套件ADK，把制程知识转为agent可读的技术层</h2>
+<p>台积电在慕尼黑OIP生态工作坊（11月24日）详述AI设计套件（ADK），将金属间距、标准单元高度、布线轨道、库单元命名规则等制程技术信息封装为AI agent可直接读取的格式，定位为对传统PDK的补充而非替代，首个覆盖节点为A14（1.4nm级）。Cadence InnoStack与Synopsys实现agent已基于ADK工作，单一自然语言提示即可生成经验证的A14自动布局布线参考流程。</p>
+<p><strong>核心看点：</strong>代工把设计知识从「人读」转为「agent读」，竞争重心从数据之争转向方法论之争；A14 PDK v0.9已开放设计导入，风险试产定于2027下半年、量产2028下半年。台积电口径：数字设计效率提升3至5倍，模拟/射频最高6倍，目标将典型18个月设计周期压缩至12个月以内。</p>
+<p class="source">来源：<a href="https://semiwiki.com/semiconductor-manufacturers/tsmc/374098-tsmcs-ai-design-kit-bringing-agentic-ai-into-chip-design">SemiWiki</a></p>
+</div>
+
+<div class="card">
+<h2>03 · Intel 18A-P进入风险生产，签下首个外部代工客户</h2>
+<p>Intel在VLSI Symposium上宣布18A-P进入风险试产，较18A在等功耗下性能提升9%、等性能下功耗降低18%，借助双接触Power Boost器件、热阻改善与设计-工艺协同优化（DTCO）实现。同期传Intel Foundry签下首个外部代工客户，指向微软下一代Maia加速器，预计2026年四季度量产。</p>
+<p><strong>核心看点：</strong>18A-P从路线图项变为可用量产平台并吸引美国超大规模客户，是Intel代工转型的首个外部订单验证；微软或借此建立不暴露于TSMC产能约束的美国本土供应链，双方预计运行DTCO并嵌入冗余计算阵列以支持产后可修复。</p>
+<p class="source">来源：<a href="https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-secures-contract-to-build-microsofts-maia-2-next-gen-ai-processor-on-18a-18a-p-node-claims-report-could-be-first-step-in-ongoing-partnership">Tom's Hardware</a></p>
+</div>
+
+<div class="card">
+<h2>04 · NVIDIA与日月光旗下SPIL达成多亿美元封装扩产协议</h2>
+<p>NVIDIA与日月光旗下Siliconware Precision Industries（SPIL）于11月18日宣布多亿美元、多年期协议，显著扩大台湾先进封装产能，以应对AI加速器需求对全球供应链的压力。SPIL计划将其专供AI加速器的先进封装合同产能提升约三倍，直接指向TSMC CoWoS之外的产能补充。</p>
+<p><strong>核心看点：</strong>在CoWoS满载背景下，NVIDIA通过资助外包OSAT为封装产能「脱瓶颈」，先进封装正式成为AI硬件供应链的核心竞争层；该动作与TSMC自身扩产、OSAT提价形成呼应，指向封装环节的定价权持续集中。</p>
+<p class="source">来源：<a href="https://anysilicon.com/news">AnySilicon 新闻库（11月18日）</a></p>
+</div>
+
+<div class="refs">
+<h2>参考资料</h2>
+<ol>
+<li><a href="https://futurumgroup.com/insights/microsoft-picks-intel-emib-to-package-future-azure-silicon">Microsoft Picks Intel EMIB Packaging for Azure Silicon — Futurum Group</a></li>
+<li><a href="https://semiwiki.com/semiconductor-manufacturers/tsmc/374098-tsmcs-ai-design-kit-bringing-agentic-ai-into-chip-design">TSMC's AI Design Kit: Bringing Agentic AI Into Chip Design — SemiWiki</a></li>
+<li><a href="https://www.tomshardware.com/tech-industry/semiconductors/intel-foundry-secures-contract-to-build-microsofts-maia-2-next-gen-ai-processor-on-18a-18a-p-node-claims-report-could-be-first-step-in-ongoing-partnership">Intel Foundry secures contract to build Microsoft's Maia 2 on 18A/18A-P — Tom's Hardware</a></li>
+<li><a href="https://anysilicon.com/news">NVIDIA and SPIL advance packaging expansion — AnySilicon News (Nov 18, 2026)</a></li>
+</ol>
+</div>
+</body>
+</html>
